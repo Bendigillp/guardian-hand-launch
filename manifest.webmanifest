@@ -1,0 +1,19 @@
+{
+  "name": "GUARDian — Born To Roar Launch",
+  "short_name": "Born To Roar",
+  "description": "Interactive touchscreen brand launch experience",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#051024",
+  "theme_color": "#051024",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
