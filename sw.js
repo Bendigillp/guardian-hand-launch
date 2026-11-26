@@ -1,4 +1,4 @@
-const CACHE_NAME = 'guardian-roar-v1';
+const CACHE_NAME = 'guardian-roar-v3';
 const PRECACHE_URLS = [
   './',
   './index.html',
@@ -7,6 +7,8 @@ const PRECACHE_URLS = [
   './app.js',
   './manifest.webmanifest',
   './assets/icon.svg',
+  './assets/guardian-logo.png',
+  './assets/usv-logo.png',
   './assets/tiger-idle.jpg',
   './assets/tiger-roar.jpg'
 ];

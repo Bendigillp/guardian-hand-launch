@@ -47,10 +47,15 @@
 
   // Config-bound elements
   const brandTitleDisplay = document.getElementById('brandTitleDisplay');
+  const guardianLogoImg = document.getElementById('guardianLogoImg');
+  const brandLeft = document.getElementById('brandLeft');
   const partnerBadgeDisplay = document.getElementById('partnerBadgeDisplay');
+  const usvLogoImg = document.getElementById('usvLogoImg');
+  const partnerBadgeText = document.getElementById('partnerBadgeText');
   const splashHeadlineTop = document.getElementById('splashHeadlineTop');
   const splashHeadlineBottom = document.getElementById('splashHeadlineBottom');
   const coreBrandText = document.getElementById('coreBrandText');
+  const coreBrandLogoImg = document.getElementById('coreBrandLogoImg');
   const roarSubDisplay = document.getElementById('roarSubDisplay');
   const roarMainDisplay = document.getElementById('roarMainDisplay');
 
@@ -120,10 +125,22 @@
   }
 
   function applyConfig() {
+    const isDefaultGuardian = config.brandName.trim().toLowerCase() === 'guardian';
+    brandLeft.classList.toggle('brand-pill-logo', isDefaultGuardian);
+    guardianLogoImg.classList.toggle('hidden', !isDefaultGuardian);
+    brandTitleDisplay.classList.toggle('hidden', isDefaultGuardian);
     brandTitleDisplay.textContent = config.brandName;
-    partnerBadgeDisplay.textContent = config.partnerBadge;
+
+    const isDefaultUsv = config.partnerBadge.trim().toUpperCase() === 'USV';
+    partnerBadgeDisplay.classList.toggle('partner-badge-logo', isDefaultUsv);
+    usvLogoImg.classList.toggle('hidden', !isDefaultUsv);
+    partnerBadgeText.classList.toggle('hidden', isDefaultUsv);
+    partnerBadgeText.textContent = config.partnerBadge;
+
     splashHeadlineTop.textContent = config.roarSub;
     splashHeadlineBottom.textContent = config.roarMain;
+    coreBrandLogoImg.classList.toggle('hidden', !isDefaultGuardian);
+    coreBrandText.classList.toggle('hidden', isDefaultGuardian);
     coreBrandText.textContent = config.brandName;
     roarSubDisplay.textContent = config.roarSub;
     roarMainDisplay.textContent = config.roarMain;
